@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: cache
+  datasource:
+    url: jdbc:postgresql://localhost:5435/cache
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    defer-datasource-initialization: true
+    properties:
+      hibernate.format_sql: true
+  sql:
+    init:
+      mode: always
+      data-locations: classpath:script.sql
+
